@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MindTime</string>
+    <string name="service_description">MindTime uses app window changes to measure foreground screen time, enforce parent app rules and student focus sessions, and show clear restriction notices. It never reads screen text, messages, passwords, or raw audio.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#225C49</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F8F2</item>
+        <item name="android:navigationBarColor">#F7F8F2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
